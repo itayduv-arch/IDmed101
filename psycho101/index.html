@@ -294,7 +294,7 @@ button:focus-visible,.answer:focus-visible,.nav-btn:focus-visible,.lesson-node:f
 <body>
   <div id="app"></div>
   <script>
-const PSYCHO101_BUILD_VERSION="20261122-84";
+const PSYCHO101_BUILD_VERSION="20261123-85";
 (async()=>{
   try{
     const r=await fetch('./version.json?t='+Date.now(),{cache:'no-store'});
@@ -479,7 +479,7 @@ const wordBank = [
   {
     "word": "מאויש",
     "definition": "שיש בו אדם הממלא תפקיד או מפעיל אותו",
-    "sentence": "עמדת הקבלה הייתה [[word]] לאורך כל הלילה.",
+    "sentence": "דלפק הקבלה היה [[word]] לאורך כל הלילה.",
     "level": 2,
     "official": true,
     "synonyms": [
@@ -502,7 +502,7 @@ const wordBank = [
   {
     "word": "אמיד",
     "definition": "בעל אמצעים כלכליים רבים יחסית",
-    "sentence": "המשפחה הייתה [[word]] ויכלה לממן את הפרויקט בעצמה.",
+    "sentence": "האב היה [[word]] ויכול לממן את הפרויקט בעצמו.",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -546,7 +546,7 @@ const wordBank = [
   {
     "word": "דלוח",
     "definition": "עכור; בהשאלה, חסר חיוניות או עניין",
-    "sentence": "לאחר הגשם המים בנחל היו [[word]].",
+    "sentence": "לאחר הגשם הנחל נראה [[word]].",
     "level": 3,
     "official": false,
     "synonyms": [
@@ -792,7 +792,7 @@ const wordBank = [
   {
     "word": "עגום",
     "definition": "עצוב, קודר או חסר תקווה",
-    "sentence": "התחזית הכלכלית שהוצגה הייתה [[word]].",
+    "sentence": "המצב הכלכלי שהוצג היה [[word]].",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -838,7 +838,7 @@ const wordBank = [
   {
     "word": "פזיז",
     "definition": "פועל במהירות וללא שיקול דעת מספיק",
-    "sentence": "הוא התחרט על ההחלטה ה[[word]] שקיבל מתוך כעס.",
+    "sentence": "הוא התחרט על צעד [[word]] שעשה מתוך כעס.",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -883,7 +883,7 @@ const wordBank = [
   {
     "word": "שאנן",
     "definition": "רגוע ובטוח מדי, לעיתים מתוך חוסר מודעות לסכנה",
-    "sentence": "הקבוצה נעשתה [[word]] לאחר יתרון מוקדם במשחק.",
+    "sentence": "השחקן נעשה [[word]] לאחר יתרון מוקדם במשחק.",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -905,7 +905,7 @@ const wordBank = [
   {
     "word": "שרירותי",
     "definition": "נקבע ללא נימוק ענייני, לפי רצון בלבד",
-    "sentence": "החלוקה נראתה [[word]] ולא התבססה על קריטריון ברור.",
+    "sentence": "השיבוץ נראה [[word]] ולא התבסס על קריטריונים ברורים.",
     "level": 3,
     "official": false,
     "synonyms": [
@@ -1097,7 +1097,7 @@ const wordBank = [
   {
     "word": "מופרך",
     "definition": "חסר יסוד, בלתי סביר או שגוי בבירור",
-    "sentence": "הטענה נשמעה [[word]] משום שסתרה את כל הנתונים.",
+    "sentence": "הנימוק נשמע [[word]] משום שסתר את כל הנתונים.",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -1119,7 +1119,7 @@ const wordBank = [
   {
     "word": "נחרץ",
     "definition": "חד־משמעי, החלטי וללא היסוס",
-    "sentence": "הוועדה פרסמה הודעה [[word]] נגד ההצעה.",
+    "sentence": "הדובר פרסם גינוי [[word]] למעשה.",
     "level": 2,
     "official": false,
     "synonyms": [
@@ -1152,7 +1152,7 @@ const wordBank = [
   {
     "word": "ספורדי",
     "definition": "מופיע מדי פעם, באופן לא רציף או לא סדיר",
-    "sentence": "באזור נרשמו מקרים [[word]] בלבד של המחלה.",
+    "sentence": "מדי פעם נצפה מקרה [[word]] של המחלה.",
     "level": 3,
     "official": false,
     "synonyms": [
@@ -1381,11 +1381,11 @@ const wordBank = [
   },
   {
     "word": "אורחא",
-    "definition": "דרך או אופן; מופיע בעיקר בצירופים ובמשלב גבוה",
-    "sentence": "הסוגיה נבחנה [[word]] שונה מזו שהייתה מקובלת בעבר.",
+    "definition": "דרך בארמית; בעיקר בצירוף ״אגב אורחא״ שפירושו בדרך אגב",
+    "sentence": "העורך העיר, אגב [[word]], כי חסר מקור לטענה.",
     "synonyms": [
       "דרך",
-      "אופן"
+      "בדרך אגב"
     ],
     "level": 4,
     "official": false,
@@ -1442,7 +1442,7 @@ const wordBank = [
   {
     "word": "אל נכון",
     "definition": "ככל הנראה או בוודאות לפי ההקשר",
-    "sentence": "הוא [[word]] הבין שהדיון יימשך זמן רב מן הצפוי.",
+    "sentence": "הוא הבין [[word]] את משמעות ההחלטה.",
     "synonyms": [
       "כנראה",
       "בוודאי"
@@ -1620,7 +1620,7 @@ const wordBank = [
   {
     "word": "ביכר",
     "definition": "העדיף דבר אחד על פני אחר",
-    "sentence": "הוועדה [[word]] פתרון פשוט על פני חלופה יקרה יותר.",
+    "sentence": "יושב ראש הוועדה [[word]] פתרון פשוט על פני חלופה יקרה יותר.",
     "synonyms": [
       "העדיף"
     ],
@@ -1666,11 +1666,11 @@ const wordBank = [
   },
   {
     "word": "בער",
-    "definition": "היה חסר ידע; או עלה באש, לפי ההקשר",
-    "sentence": "מי ש[[word]] בפרטי החוק עלול לפרש אותו באופן שגוי.",
+    "definition": "חסר השכלה או ידע, בור (במשלב גבוה)",
+    "sentence": "הוא הודה כי הוא [[word]] בענייני החוק וביקש הסבר בסיסי.",
     "synonyms": [
-      "היה נבער",
-      "לא ידע"
+      "בור",
+      "חסר ידע"
     ],
     "level": 4,
     "official": false,
@@ -1786,7 +1786,7 @@ const wordBank = [
   {
     "word": "דלה",
     "definition": "הוציא או הפיק דבר מה מתוך מקור",
-    "sentence": "החוקרים [[word]] מידע רב מן הראיונות.",
+    "sentence": "החוקר [[word]] מידע רב מן הראיונות.",
     "synonyms": [
       "הפיק",
       "הוציא"
@@ -1988,7 +1988,7 @@ const wordBank = [
   {
     "word": "התנצח",
     "definition": "התווכח בעקשנות, לעיתים מתוך רצון לנצח",
-    "sentence": "שני הדוברים [[word]] במשך שעה מבלי להתקרב להסכמה.",
+    "sentence": "הנואם [[word]] עם יריבו במשך שעה בלי להתקרב להסכמה.",
     "synonyms": [
       "התווכח",
       "התפלמס"
@@ -2107,7 +2107,7 @@ const wordBank = [
   {
     "word": "יומרני",
     "definition": "מתיימר ליותר מכפי יכולתו או ערכו",
-    "sentence": "התוכנית נשמעה [[word]] ביחס למשאבים שעמדו לרשות הצוות.",
+    "sentence": "הרעיון נשמע [[word]] ביחס למשאבים שעמדו לרשות הצוות.",
     "synonyms": [
       "מתיימר",
       "ראוותני"
@@ -2333,7 +2333,7 @@ const wordBank = [
   {
     "word": "להסכית",
     "definition": "להקשיב בתשומת לב",
-    "sentence": "הקהל [[word]] לדברי העדה.",
+    "sentence": "הקהל התבקש [[word]] לדבריה של העדה.",
     "synonyms": [
       "להקשיב",
       "להאזין"
@@ -2369,7 +2369,7 @@ const wordBank = [
   {
     "word": "להפציר",
     "definition": "לבקש שוב ושוב ובתקיפות",
-    "sentence": "הם [[word]] בו להישאר עד תום האירוע.",
+    "sentence": "הם החלו [[word]] בו להישאר עד תום האירוע.",
     "synonyms": [
       "להתחנן",
       "לבקש בעקשנות"
@@ -2441,7 +2441,7 @@ const wordBank = [
   {
     "word": "לשוות",
     "definition": "להעניק לדבר מראה או אופי מסוים",
-    "sentence": "התאורה הרכה [[word]] לחדר אווירה רגועה.",
+    "sentence": "התאורה הרכה נועדה [[word]] לחדר אווירה רגועה.",
     "synonyms": [
       "להעניק",
       "להקנות"
@@ -2609,7 +2609,7 @@ const wordBank = [
   {
     "word": "מסויג",
     "definition": "שאינו מקבל דבר במלואו ומביע הסתייגות",
-    "sentence": "תמיכתו בתוכנית הייתה [[word]].",
+    "sentence": "המנהל נותר [[word]] כלפי התוכנית.",
     "synonyms": [
       "מסופק",
       "מסתייג"
@@ -2633,7 +2633,7 @@ const wordBank = [
   {
     "word": "מפוכח",
     "definition": "רואה את המציאות באופן שקול וללא אשליות",
-    "sentence": "לאחר ההתלהבות הראשונית נערכה הערכה [[word]] יותר.",
+    "sentence": "הדיון דרש מבט [[word]] על יתרונות ההצעה וחסרונותיה.",
     "synonyms": [
       "מציאותי",
       "שקול"
@@ -2645,7 +2645,7 @@ const wordBank = [
   {
     "word": "מפליג",
     "definition": "רב מאוד או מוגזם; גם מתקדם בשיט",
-    "sentence": "הוא זכה לשבחים [[word]] על עבודתו.",
+    "sentence": "הדוח כלל תיאור [[word]] של הישגי הקבוצה.",
     "synonyms": [
       "מוגזם",
       "רב"
@@ -2681,7 +2681,7 @@ const wordBank = [
   {
     "word": "משלח יד",
     "definition": "מקצוע או עיסוק שממנו אדם מתפרנס",
-    "sentence": "הוא נשאל מהו [[word]] לפני שהגיש את הבקשה.",
+    "sentence": "הנגרות שימשה אותו כ[[word]] במשך שנים.",
     "synonyms": [
       "מקצוע",
       "עיסוק"
@@ -2693,7 +2693,7 @@ const wordBank = [
   {
     "word": "משמים",
     "definition": "משעמם וחסר עניין",
-    "sentence": "ההרצאה הייתה [[word]] למרות הנושא המסקרן.",
+    "sentence": "הדיון היה [[word]] למרות הנושא המסקרן.",
     "synonyms": [
       "משעמם",
       "חדגוני"
@@ -2705,7 +2705,7 @@ const wordBank = [
   {
     "word": "מתון",
     "definition": "שאינו קיצוני בעוצמתו או בעמדתו",
-    "sentence": "התגובה הייתה [[word]] ביחס לחומרת האירוע.",
+    "sentence": "המנהל בחר בניסוח [[word]] ביחס לחומרת האירוע.",
     "synonyms": [
       "מרוסן",
       "לא קיצוני"
@@ -2729,7 +2729,7 @@ const wordBank = [
   {
     "word": "נאור",
     "definition": "משכיל, מתקדם ובעל תפיסה פתוחה",
-    "sentence": "הוא ביקש לקדם מדיניות [[word]] וסובלנית יותר.",
+    "sentence": "הוא ביקש לקדם חזון [[word]] וסובלני יותר.",
     "synonyms": [
       "משכיל",
       "מתקדם"
@@ -2752,7 +2752,7 @@ const wordBank = [
   {
     "word": "נהנתן",
     "definition": "מי שמרבה לבקש הנאות ונוחות",
-    "sentence": "הדמות מתוארת כ[[word]] שאינה מוכנה לוותר על מותרות.",
+    "sentence": "האיש מתואר כ[[word]] שאינו מוכן לוותר על מותרות.",
     "synonyms": [
       "רודף תענוגות"
     ],
@@ -2763,7 +2763,7 @@ const wordBank = [
   {
     "word": "נוקב",
     "definition": "חד וחודר; בהשאלה, חריף ומדויק",
-    "sentence": "העיתונאי הציג ביקורת [[word]] על התוכנית.",
+    "sentence": "העיתונאי פרסם מאמר [[word]] על התוכנית.",
     "synonyms": [
       "חריף",
       "חד"
@@ -2823,7 +2823,7 @@ const wordBank = [
   {
     "word": "נפעם",
     "definition": "נרגש ומתפעל מאוד",
-    "sentence": "המבקרים היו [[word]] מן הנוף שנגלה לעיניהם.",
+    "sentence": "המבקר היה [[word]] מן הנוף שנגלה לעיניו.",
     "synonyms": [
       "נרגש",
       "משתאה"
@@ -2835,7 +2835,7 @@ const wordBank = [
   {
     "word": "נפסד",
     "definition": "פגום, מושחת או בעל ערך ירוד",
-    "sentence": "הטיעון נשען על הנחה [[word]] ולכן המסקנה אינה תקפה.",
+    "sentence": "הטיעון נשען על עיקרון [[word]], ולכן המסקנה אינה תקפה.",
     "synonyms": [
       "פסול",
       "פגום"
@@ -2859,7 +2859,7 @@ const wordBank = [
   {
     "word": "נשגב",
     "definition": "רם ונעלה, לעיתים מעבר להשגה רגילה",
-    "sentence": "היצירה מבקשת לעסוק ברעיונות [[word]].",
+    "sentence": "היצירה מבקשת לעסוק ברעיון [[word]].",
     "synonyms": [
       "נעלה",
       "מרומם"
@@ -2871,7 +2871,7 @@ const wordBank = [
   {
     "word": "סדיר",
     "definition": "קבוע ומאורגן לפי סדר",
-    "sentence": "המערכת חזרה לפעילות [[word]] לאחר התקלה.",
+    "sentence": "המערכת חזרה לפעול באופן [[word]] לאחר התקלה.",
     "synonyms": [
       "קבוע",
       "תקין"
@@ -2895,7 +2895,7 @@ const wordBank = [
   {
     "word": "עכור",
     "definition": "שאינו צלול; בהשאלה, קודר או מעורפל",
-    "sentence": "המים נעשו [[word]] לאחר הסערה.",
+    "sentence": "הנחל נעשה [[word]] לאחר הסערה.",
     "synonyms": [
       "עכוב",
       "לא צלול"
@@ -2994,7 +2994,7 @@ const wordBank = [
     "sentence": "השר הגיע לאירוע עם [[word]] גדולה.",
     "synonyms": [
       "חבורה מלווה",
-      "חבורה מלווה"
+      "מלווים"
     ],
     "level": 3,
     "official": false,
@@ -3003,7 +3003,7 @@ const wordBank = [
   {
     "word": "פרגמטי",
     "definition": "מעשי ומכוון לתוצאה יותר מאשר לעיקרון מופשט",
-    "sentence": "הוא נקט גישה [[word]] כדי להגיע להסכמה.",
+    "sentence": "הוא בחר בפתרון [[word]] כדי להגיע להסכמה.",
     "synonyms": [
       "מעשי",
       "תכליתי"
@@ -3027,7 +3027,7 @@ const wordBank = [
   {
     "word": "צידד",
     "definition": "תמך בעמדה או בצד מסוים",
-    "sentence": "רוב חברי הוועדה [[word]] בהצעה המתונה.",
+    "sentence": "יושב ראש הוועדה [[word]] בהצעה המתונה.",
     "synonyms": [
       "תמך",
       "הסכים עם"
@@ -3039,7 +3039,7 @@ const wordBank = [
   {
     "word": "צמיתות",
     "definition": "מצב של כפיפות קבועה; בצירוף לצמיתות, לתמיד",
-    "sentence": "ההחלטה אינה זמנית אלא תקפה [[word]].",
+    "sentence": "הרישיון נשלל ל[[word]] בעקבות ההפרה החמורה.",
     "synonyms": [
       "לתמיד",
       "בקביעות"
@@ -3099,7 +3099,7 @@ const wordBank = [
   {
     "word": "קרתני",
     "definition": "צר אופקים ומאפיין מקום קטן ומבודד",
-    "sentence": "הוא ביקש להשתחרר מן האווירה ה[[word]] של העיירה.",
+    "sentence": "הוא תיאר את המקום כ[[word]] וצר אופקים.",
     "synonyms": [
       "צר אופקים",
       "פרובינציאלי"
@@ -3147,7 +3147,7 @@ const wordBank = [
   {
     "word": "שידל",
     "definition": "ניסה לשכנע בעדינות או בהתמדה",
-    "sentence": "חבריו [[word]] בו להצטרף אליהם.",
+    "sentence": "הוא [[word]] את חבריו להצטרף אליו.",
     "synonyms": [
       "שכנע",
       "פיתה"
@@ -3159,7 +3159,7 @@ const wordBank = [
   {
     "word": "שיווע",
     "definition": "ביקש או קרא לעזרה בעוצמה",
-    "sentence": "התושבים [[word]] לסיוע לאחר הסופה.",
+    "sentence": "התושב [[word]] לסיוע לאחר הסופה.",
     "synonyms": [
       "זעק לעזרה",
       "התחנן"
@@ -3183,7 +3183,7 @@ const wordBank = [
   {
     "word": "שקול",
     "definition": "מחושב ומאוזן; או בעל משקל שווה",
-    "sentence": "הוועדה קיבלה החלטה [[word]] לאחר שבחנה את כל הנתונים.",
+    "sentence": "החוקר בחר בצעד [[word]] לאחר שבחן את הנתונים.",
     "synonyms": [
       "מאוזן",
       "מחושב"
@@ -3231,7 +3231,7 @@ const wordBank = [
   {
     "word": "תלוש",
     "definition": "מנותק מהקשר או מן המציאות; גם שנעקר ממקומו",
-    "sentence": "הטענה נשמעה [[word]] מן הנתונים שהוצגו.",
+    "sentence": "הנימוק נשמע [[word]] מן הנתונים שהוצגו.",
     "synonyms": [
       "מנותק",
       "חסר הקשר"
@@ -3339,7 +3339,7 @@ const wordBank = [
   {
     "word": "אליבא ד",
     "definition": "לפי דעתו של או על פי שיטתו של",
-    "sentence": "[[word]] החוקרים החדשים, יש לפרש את הנתון אחרת.",
+    "sentence": "[[word]]הרמב״ם, אפשר לפרש את ההלכה בדרך אחרת.",
     "synonyms": [
       "לפי",
       "לדעת"
@@ -3363,7 +3363,7 @@ const wordBank = [
   {
     "word": "אפס קצהו",
     "definition": "חלק קטן בלבד מדבר גדול",
-    "sentence": "הדוגמה שהוצגה היא רק [[word]] של הבעיה.",
+    "sentence": "הדוגמה שהוצגה חשפה רק [[word]] של היקף הבעיה.",
     "synonyms": [
       "מעט מזעיר",
       "חלק קטן"
@@ -3673,11 +3673,11 @@ const wordBank = [
   },
   {
     "word": "זוטא",
-    "definition": "עניין קטן וחסר חשיבות יחסית",
-    "sentence": "אין טעם לעכב את הדיון בגלל [[word]] טכנית.",
+    "definition": "קטן או מצומצם; ״משפט זוטא״ הוא הליך משפטי לבירור קבילות הודאה",
+    "sentence": "השופט קיים משפט [[word]] לבירור קבילות ההודאה.",
     "synonyms": [
-      "פרט שולי",
-      "עניין פעוט"
+      "קטן",
+      "מצומצם"
     ],
     "level": 4,
     "official": false,
@@ -3722,7 +3722,7 @@ const wordBank = [
   {
     "word": "חרישי",
     "definition": "שקט מאוד וכמעט שאינו נשמע",
-    "sentence": "שיחה [[word]] התנהלה בפינת החדר.",
+    "sentence": "ליד החלון נשמע קול [[word]].",
     "synonyms": [
       "שקט",
       "לחשני"
@@ -3758,7 +3758,7 @@ const wordBank = [
   {
     "word": "יגע",
     "definition": "עייף לאחר מאמץ",
-    "sentence": "בסוף המסלול הגיעו המטיילים [[word]] אך מרוצים.",
+    "sentence": "בסוף המסלול הגיע המטייל [[word]] אך מרוצה.",
     "synonyms": [
       "עייף",
       "מותש"
@@ -3998,7 +3998,7 @@ const wordBank = [
   {
     "word": "מנגד",
     "definition": "מול; בהשאלה, לעומת זאת",
-    "sentence": "חלק תמכו במהלך, ומ[[word]] אחרים התנגדו לו.",
+    "sentence": "חלק תמכו במהלך, ו[[word]] אחרים התנגדו לו.",
     "synonyms": [
       "לעומת זאת",
       "ממול"
@@ -4010,7 +4010,7 @@ const wordBank = [
   {
     "word": "מסויגות",
     "definition": "זהירות והימנעות מהסכמה מלאה",
-    "sentence": "החוקרים קיבלו את התוצאה ב[[word]].",
+    "sentence": "בקרב החוקרים ניכרה [[word]] כלפי התוצאה.",
     "synonyms": [
       "זהירות",
       "הסתייגות"
@@ -4046,7 +4046,7 @@ const wordBank = [
   {
     "word": "מפח נפש",
     "definition": "אכזבה וצער בעקבות כישלון",
-    "sentence": "ההודעה גרמה לו [[word]] רב.",
+    "sentence": "ההודעה הסבה לו [[word]] רב.",
     "synonyms": [
       "אכזבה",
       "צער"
@@ -4117,7 +4117,7 @@ const wordBank = [
   {
     "word": "נחפז",
     "definition": "ממהר ופועל בלי די שיקול דעת",
-    "sentence": "ההחלטה הייתה [[word]] ונדרשה בחינה מחדש.",
+    "sentence": "המהלך היה [[word]] ונדרשה בחינה מחדש.",
     "synonyms": [
       "פזיז",
       "ממהר"
@@ -4392,7 +4392,7 @@ const wordBank = [
   {
     "word": "תוגה",
     "definition": "עצב עמוק",
-    "sentence": "הפרידה מילאה אותו [[word]].",
+    "sentence": "הפרידה עוררה בו [[word]] רבה.",
     "synonyms": [
       "יגון",
       "עצבות"
@@ -4481,7 +4481,7 @@ const wordBank = [
 <script src="./analogies_20261114.js?v=20261114-73"></script>
 <script src="./analogies_20261115.js?v=20261115-75"></script>
 <script src="./short_method_annotations_20261021.js?v=20261021-49"></script>
-<script src="./time_attack_words_20261111.js?v=20261112-69"></script>
+<script src="./time_attack_words_20261111.js?v=20261123-85"></script>
 <script src="./time_attack_20261110.js?v=20261112-70"></script>
 <script>
 const STORAGE_KEY="psycho101-state-v3";
@@ -4937,7 +4937,40 @@ function dueCount(){const n=Date.now();return wordBank.filter(w=>{const s=getWor
 function unseenCount(){return wordBank.filter(w=>getWordStat(w.word).seen===0).length}
 function masteredCount(){return wordBank.filter(w=>getWordStat(w.word).box>=4).length}
 function selectWords(count=15){const n=Date.now(),target=adaptiveLevel({category:'מילים',topic:'אוצר מילים בהקשר'});const scored=wordBank.map(w=>{const s=getWordStat(w.word);let score=0;if(s.seen===0)score=650;else if(s.dueAt<=n)score=1100+(5-s.box)*80;else score=200+(5-s.box)*55;score-=Math.abs((w.level||2)-target)*110;score+=Math.random()*50;return{w,score}}).sort((a,b)=>b.score-a.score);return scored.slice(0,Math.min(count,scored.length)).map(x=>x.w)}
-function makeWordQuestion(entry,index){const sameLevel=wordBank.filter(w=>w.word!==entry.word&&Math.abs((w.level||2)-(entry.level||2))<=1);const pool=sameLevel.length>=3?sameLevel:wordBank.filter(w=>w.word!==entry.word);const distractors=shuffle(pool).slice(0,3);const useContext=index%2===1;const options=shuffle([entry,...distractors]);const official=entry.official?'<span class="official-mark">✓</span>':'';const syn=(entry.synonyms||[]).map(escapeHtml).join(' · ');const extra=`<div class="learning-extra"><strong>מילים קרובות</strong> ${syn||'—'}<br><strong>רמה</strong> ${entry.level||2}/4 ${entry.official?' · ✓ נצפתה בחומר מאל״ו שנבדק':''}</div>`;if(useContext){return{id:`w-${entry.word}-context`,word:entry.word,category:"מילים",topic:"אוצר מילים בהקשר",difficulty:entry.level||2,prompt:`איזו מילה משלימה את המשפט בצורה הטובה ביותר?<br><br>“${entry.sentence.replace('[[word]]','_____')}”`,answers:options.map(o=>o.word),correct:options.findIndex(o=>o.word===entry.word),explanation:`<strong>${entry.word}</strong> — ${entry.definition}.${extra}`}}return{id:`w-${entry.word}-definition`,word:entry.word,category:"מילים",topic:"פירושי מילים",difficulty:entry.level||2,prompt:`מה פירוש המילה „${entry.word}”? ${official}`,answers:options.map(o=>o.definition),correct:options.findIndex(o=>o.word===entry.word),explanation:`<strong>${entry.word}</strong> — ${entry.definition}.${extra}`}}
+function makeWordQuestion(entry,index){
+  // Context practice shows a grammatically curated complete sentence. Random words
+  // cannot safely be inserted into one blank: Hebrew agreement is gender/number/tense sensitive.
+  const sameLevel=wordBank.filter(w=>w.word!==entry.word&&Math.abs((w.level||2)-(entry.level||2))<=1);
+  const pool=sameLevel.length>=3?sameLevel:wordBank.filter(w=>w.word!==entry.word);
+  const usedDefinitions=new Set([entry.definition]);
+  const distractors=[];
+  for(const candidate of shuffle(pool)){
+    if(usedDefinitions.has(candidate.definition))continue;
+    usedDefinitions.add(candidate.definition);
+    distractors.push(candidate);
+    if(distractors.length>=3)break;
+  }
+  const options=shuffle([entry,...distractors]);
+  const official=entry.official?'<span class="official-mark">✓</span>':'';
+  const syn=(entry.synonyms||[]).map(escapeHtml).join(' · ');
+  const extra=`<div class="learning-extra"><strong>מילים קרובות</strong> ${syn||'—'}<br><strong>רמה</strong> ${entry.level||2}/4 ${entry.official?' · ✓ נצפתה בחומר מאל״ו שנבדק':''}</div>`;
+  const useContext=index%2===1;
+  const sentence=entry.sentence.replace('[[word]]',`<strong>${escapeHtml(entry.word)}</strong>`);
+  const prompt=useContext
+    ? `מה פירוש המילה המודגשת במשפט הבא?<br><br>“${sentence}”`
+    : `מה פירוש המילה „${escapeHtml(entry.word)}”? ${official}`;
+  return{
+    id:`w-${entry.word}-${useContext?'context':'definition'}`,
+    word:entry.word,
+    category:"מילים",
+    topic:useContext?"אוצר מילים בהקשר":"פירושי מילים",
+    difficulty:entry.level||2,
+    prompt,
+    answers:options.map(o=>o.definition),
+    correct:options.findIndex(o=>o.word===entry.word),
+    explanation:`<strong>${escapeHtml(entry.word)}</strong> — ${escapeHtml(entry.definition)}.${extra}`
+  };
+}
 function buildWordQuestions(count=15){return selectWords(count).map(makeWordQuestion)}
 
 function nav(active){return`<nav class="bottom-nav" style="grid-template-columns:repeat(6,1fr)"><button class="nav-btn ${active==='home'?'active':''}" onclick="go('home')"><b>⌂</b>בית</button><button class="nav-btn ${active==='practice'?'active':''}" onclick="go('practice-menu')"><b>✎</b>תרגול</button><button class="nav-btn ${active==='words'?'active':''}" onclick="go('words-dashboard')"><b>א</b>מילים</button><button class="nav-btn ${active==='leaderboard'?'active':''}" onclick="go('leaderboard')"><b>🏆</b>דירוג</button><button class="nav-btn ${active==='errors'?'active':''}" onclick="go('errors')"><b>!</b>טעויות</button><button class="nav-btn ${active==='progress'?'active':''}" onclick="go('progress')"><b>↗</b>התקדמות</button></nav>`}
