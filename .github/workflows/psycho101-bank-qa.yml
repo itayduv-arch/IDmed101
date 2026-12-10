@@ -1,0 +1,81 @@
+name: Psycho101 question-bank quality gate
+
+on:
+  pull_request:
+    paths:
+      - 'psycho101/verbal_quality_*.js'
+      - 'psycho101/time_attack_words_*.js'
+      - 'psycho101/tools/qa-check.cjs'
+      - 'psycho101/index.html'
+      - '.github/workflows/psycho101-bank-qa.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'psycho101/verbal_quality_*.js'
+      - 'psycho101/time_attack_words_*.js'
+      - 'psycho101/tools/qa-check.cjs'
+      - 'psycho101/index.html'
+      - '.github/workflows/psycho101-bank-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate bank schema and cross-file uniqueness without executing bank sources
+        shell: bash
+        run: |
+          node - <<'NODE'
+          'use strict';
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { spawnSync } = require('node:child_process');
+          const { parseBank } = require('./psycho101/tools/qa-check.cjs');
+          const root = 'psycho101';
+          const banks = fs.readdirSync(root)
+            .filter(name => /^verbal_quality_\d{8}\.js$/.test(name))
+            .sort()
+            .map(name => path.join(root, name));
+          const vocabulary = path.join(root, 'time_attack_words_20261111.js');
+          if (!banks.length || !fs.existsSync(vocabulary)) {
+            throw Error('Expected Psycho101 question banks are missing');
+          }
+          const files = [...banks, vocabulary];
+          const run = spawnSync(process.execPath,
+            ['psycho101/tools/qa-check.cjs', ...files], {stdio: 'inherit'});
+          if (run.error) throw run.error;
+          if (run.status !== 0) process.exit(run.status || 1);
+          const allIds = new Set();
+          const allPrompts = new Set();
+          const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+          const normalize = value => String(value || '').normalize('NFC')
+            .trim().replace(/\s+/g, ' ');
+          for (const file of files) {
+            if (!index.includes(path.basename(file))) {
+              throw Error('Bank not referenced in Psycho101 index: ' + file);
+            }
+            const bank = parseBank(fs.readFileSync(file, 'utf8'));
+            for (const item of bank.rows) {
+              const id = bank.kind + ':' + String(item.id);
+              const prompt = bank.kind + ':' + normalize(item.prompt);
+              if (allIds.has(id)) throw Error('Duplicate cross-bank ID: ' + id);
+              if (allPrompts.has(prompt)) {
+                throw Error('Duplicate cross-bank prompt: ' + prompt);
+              }
+              allIds.add(id);
+              allPrompts.add(prompt);
+            }
+          }
+          console.log('PASS: ' + files.length + ' banks, ' +
+            allIds.size + ' questions, unique IDs/prompts and active references.');
+          NODE
+      - name: Regression - explanation metadata follows shuffled answers
+        run: node psycho101/tests/answer_shuffle.cjs
