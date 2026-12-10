@@ -1,6 +1,11 @@
 name: App health checks
 
 on:
+  pull_request:
+    paths:
+      - 'idmed101/**'
+      - 'psycho101/**'
+      - '.github/workflows/health-fix-both-apps-v2.yml'
   push:
     paths:
       - 'idmed101/**'
