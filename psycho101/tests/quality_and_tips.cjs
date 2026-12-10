@@ -6,6 +6,9 @@ const scriptRe=/<script\s+src="\.\/([^"]+\.js)(?:\?[^"]*)?"\s*><\/script>/g;
 const window={};
 let file,loaded=0;
 while((file=scriptRe.exec(html))!==null){
+  // The Time Attack controller is browser UI code, not a question bank.
+  // Executing it in Node's data-only VM requires a DOM and breaks this QA test.
+  if(file[1]==='time_attack_20261110.js')continue;
   const loc=path.join(root,file[1]);
   assert(fs.existsSync(loc),'Missing question bank: '+file[1]);
   vm.runInNewContext(fs.readFileSync(loc,'utf8'),{window,console}, {filename:file[1]});
