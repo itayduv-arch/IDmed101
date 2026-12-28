@@ -67,6 +67,16 @@ for(const [id,answer] of Object.entries(expected)){
  assert(q.trap&&q.trap.length>=15,'No explanation of a typical pitfall for '+id);
  assert(eligibleQuant.includes(q),'Shortcut question accidentally excluded: '+id);
 }
+// Percentage growth: original question plus eleven distinct practice variations.
+const growthExpected={"pg1228-01":"81","pg1228-02":"4","pg1228-03":"3.5","pg1228-04":"2.25","pg1228-05":"15","pg1228-06":"1.75","pg1228-07":"1.125","pg1228-08":"500%","pg1228-09":"175%","pg1228-10":"4.5","pg1228-11":"200 ש״ח","pg1228-12":"0.65"};
+for(const [id,answer] of Object.entries(growthExpected)){
+ const q=all.find(q=>q.id===id);assert(q,id+' not loaded');
+ assert.equal(q.answers[q.correct],answer,'Wrong percentage growth answer for '+id);
+ assert.equal(q.topic,'אחוזים');
+ assert(q.fastSteps?.length>=2&&q.strategy&&q.trap&&q.whenToUse,'Missing shortcut details for '+id);
+ assert(eligibleQuant.includes(q),'Percentage question excluded: '+id);
+}
+assert.deepEqual(Array.from(all.find(q=>q.id==='pg1228-01').answers),['80','81','200','800'],'Original answer choices preserved');
 const notes=window.PSYCHO101_SHORT_METHODS_20261021;
 assert(Object.keys(notes).length>=30,'Existing question tips are required');
 for(const id of Object.keys(notes)){
