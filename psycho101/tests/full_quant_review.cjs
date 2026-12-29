@@ -77,6 +77,16 @@ for(const [id,answer] of Object.entries(growthExpected)){
  assert(eligibleQuant.includes(q),'Percentage question excluded: '+id);
 }
 assert.deepEqual(Array.from(all.find(q=>q.id==='pg1228-01').answers),['80','81','200','800'],'Original answer choices preserved');
+// Digit parity: submitted question and eleven practice variants.
+const parityExpected={"dp1229-01":"50","dp1229-02":"8","dp1229-03":"108","dp1229-04":"256","dp1229-05":"24","dp1229-06":"60","dp1229-07":"60","dp1229-08":"30","dp1229-09":"540","dp1229-10":"144","dp1229-11":"20","dp1229-12":"36"};
+for(const [id,answer] of Object.entries(parityExpected)){
+ const q=all.find(q=>q.id===id);assert(q,id+' not loaded');
+ assert.equal(q.answers[q.correct],answer,'Wrong digit parity answer for '+id);
+ assert.equal(q.topic,'קומבינטוריקה');
+ assert(q.fastSteps?.length>=2&&q.strategy&&q.trap&&q.whenToUse,'Missing shortcut details for '+id);
+ assert(eligibleQuant.includes(q),'Digit parity question excluded: '+id);
+}
+assert.deepEqual(Array.from(all.find(q=>q.id==='dp1229-01').answers),['5!','4!','50','125'],'Original choices preserved');
 const notes=window.PSYCHO101_SHORT_METHODS_20261021;
 assert(Object.keys(notes).length>=30,'Existing question tips are required');
 for(const id of Object.keys(notes)){

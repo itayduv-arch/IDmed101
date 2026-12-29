@@ -294,7 +294,7 @@ button:focus-visible,.answer:focus-visible,.nav-btn:focus-visible,.lesson-node:f
 <body>
   <div id="app"></div>
   <script>
-const PSYCHO101_BUILD_VERSION="20261228-87";
+const PSYCHO101_BUILD_VERSION="20261229-88";
 (async()=>{
   try{
     const r=await fetch('./version.json?t='+Date.now(),{cache:'no-store'});
@@ -4469,6 +4469,7 @@ const wordBank = [
 <script src="./equal_powers_equations_20261113.js?v=20261113-72"></script>
 <script src="./stock_percentage_20261115.js?v=20261115-74"></script>
 <script src="./percent_growth_20261228.js?v=20261228-87"></script>
+<script src="./digit_parity_20261229.js?v=20261229-88"></script>
 <script src="./divisibility_combinations_20261116.js?v=20261118-78"></script>
 <script src="./triangle_inequality_20261117.js?v=20261117-77"></script>
 <script src="./circle_area_change_20261118.js?v=20261118-79"></script>
@@ -4814,6 +4815,7 @@ questions.quantitative.push(...(window.PSYCHO101_SQUARED_INTERVALS_20261109?.qua
 questions.quantitative.push(...(window.PSYCHO101_EQUAL_POWERS_20261113?.quantitative||[]));
 questions.quantitative.push(...(window.PSYCHO101_STOCK_PERCENTAGE_20261115?.quantitative||[]));
 questions.quantitative.push(...(window.PSYCHO101_PERCENT_GROWTH_20261228?.quantitative||[]));
+questions.quantitative.push(...(window.PSYCHO101_DIGIT_PARITY_20261229?.quantitative||[]));
 questions.quantitative.push(...(window.PSYCHO101_DIVISIBILITY_COMBINATIONS_20261116?.quantitative||[]));
 questions.quantitative.push(...(window.PSYCHO101_TRIANGLE_INEQUALITY_20261117?.quantitative||[]));
 questions.quantitative.push(...(window.PSYCHO101_CIRCLE_AREA_CHANGE_20261118?.quantitative||[]));

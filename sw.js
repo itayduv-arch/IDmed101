@@ -1,4 +1,4 @@
-const CACHE_NAME='id101-flight-v45';
+const CACHE_NAME='id101-flight-v46';
 const SHELL=[
   './',
   './index.html',
@@ -51,6 +51,7 @@ const CORE=[
   './psycho101/equal_powers_equations_20261113.js',
   './psycho101/stock_percentage_20261115.js',
   './psycho101/percent_growth_20261228.js',
+  './psycho101/digit_parity_20261229.js',
   './psycho101/divisibility_combinations_20261116.js',
   './psycho101/triangle_inequality_20261117.js','./psycho101/difference_squares_20261120.js','./psycho101/packaging_remainders_20261120.js',
   './idmed101/',
