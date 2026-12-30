@@ -87,6 +87,17 @@ for(const [id,answer] of Object.entries(parityExpected)){
  assert(eligibleQuant.includes(q),'Digit parity question excluded: '+id);
 }
 assert.deepEqual(Array.from(all.find(q=>q.id==='dp1229-01').answers),['5!','4!','50','125'],'Original choices preserved');
+// Original negative powers comparison; no practice variants added.
+const neg=all.filter(q=>q.id==='negpow1230-01');
+assert.equal(neg.length,1);const originalNeg=neg[0];
+assert.equal(originalNeg.topic,'חזקות ושורשים');
+assert.deepEqual(Array.from(originalNeg.answers).map(simplify),['x<sup>4</sup>','x + 2','12x','לא ניתן לדעת']);
+assert.equal(originalNeg.correct,3);
+assert(eligibleQuant.includes(originalNeg));
+assert(originalNeg.strategy&&originalNeg.fastSteps.length===2&&originalNeg.trap&&originalNeg.whenToUse);
+const values=x=>[x**4,x+2,12*x];
+const largest=x=>values(x).indexOf(Math.max(...values(x)));
+assert.equal(largest(-2),0);assert.equal(largest(-0.5),1);
 const notes=window.PSYCHO101_SHORT_METHODS_20261021;
 assert(Object.keys(notes).length>=30,'Existing question tips are required');
 for(const id of Object.keys(notes)){
