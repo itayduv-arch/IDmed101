@@ -1,4 +1,4 @@
-const CACHE_NAME='id101-flight-v47';
+const CACHE_NAME='id101-flight-v48';
 const SHELL=[
   './',
   './index.html',

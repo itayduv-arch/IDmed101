@@ -98,6 +98,16 @@ assert(originalNeg.strategy&&originalNeg.fastSteps.length===2&&originalNeg.trap&
 const values=x=>[x**4,x+2,12*x];
 const largest=x=>values(x).indexOf(Math.max(...values(x)));
 assert.equal(largest(-2),0);assert.equal(largest(-0.5),1);
+// Original factorial units digit question, no variants.
+const fact1231=all.filter(q=>q.id==='fact1231-01');
+assert.equal(fact1231.length,1);const originalFact=fact1231[0];
+assert.equal(originalFact.topic,'עצרת');
+assert.deepEqual(Array.from(originalFact.answers),['0','2','7','4']);
+assert.equal(originalFact.correct,0);
+assert(eligibleQuant.includes(originalFact));
+assert(originalFact.strategy&&originalFact.fastSteps.length===2&&originalFact.trap&&originalFact.whenToUse);
+let units=1;for(let i=1;i<=2027;i++)units=(units*i)%10;
+assert.equal(String(units),originalFact.answers[originalFact.correct]);
 const notes=window.PSYCHO101_SHORT_METHODS_20261021;
 assert(Object.keys(notes).length>=30,'Existing question tips are required');
 for(const id of Object.keys(notes)){
